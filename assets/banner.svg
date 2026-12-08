@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <rect width="1200" height="400" fill="#1a1c1a"/>
+  <text x="60" y="90" font-family="Georgia, serif" font-size="42" fill="#eeeee6" letter-spacing="1">Coherence-Gated Alignment</text>
+  <text x="60" y="130" font-family="Georgia, serif" font-size="18" fill="#b7c4b6">A Stability-Horizon Governor for Recursive Self-Modification</text>
+  <line x1="60" y1="200" x2="1140" y2="200" stroke="#b7c4b6" stroke-width="1"/>
+  <line x1="60" y1="200" x2="1140" y2="200" stroke="#b7c4b6" stroke-width="0.5" stroke-dasharray="4 8"/>
+  <circle cx="420" cy="200" r="4" fill="#b7c4b6"/>
+  <line x1="420" y1="160" x2="420" y2="240" stroke="#b7c4b6" stroke-width="1.5"/>
+  <text x="430" y="155" font-family="Georgia, serif" font-size="14" fill="#b7c4b6">H₇ threshold</text>
+  <path d="M80 260 Q 300 180 500 210 T 900 190 T 1120 220" fill="none" stroke="#b7c4b6" stroke-width="1" opacity="0.7"/>
+  <text x="60" y="340" font-family="Georgia, serif" font-size="13" fill="#8a9389">ΔΦ → C → H₇ → Verdict → Ledger</text>
+</svg>
